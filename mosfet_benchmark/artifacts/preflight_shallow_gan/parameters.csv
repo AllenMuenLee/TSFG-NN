@@ -1,0 +1,20 @@
+model,model_name,hidden_dim,expected,parameters,hyper_parameters,predictor_parameters,hyper_hidden_dim,hyper_second_hidden_dim,polynomial_degree,correction
+relu,Classical NN (ReLU),357,2499,2499,0,2499,,,,
+tanh,Classical NN (Tanh),357,2499,2499,0,2499,,,,
+kan,KAN,52,2496,2496,0,2496,,,,
+dnn_gan,DNN + GAN,357,2499,2499,0,2499,,,,
+polynomial_2,TaylorHyperNN Original (d=2),285,2494,2494,499,1995,16.0,11.0,2.0,
+additive_2,TaylorHyperNN Additive exp (d=2),285,2495,2495,500,1995,10.0,10.0,2.0,additive
+multiplicative_2,TaylorHyperNN Multiplicative exp (d=2),285,2496,2496,501,1995,8.0,13.0,2.0,multiplicative
+polynomial_6,TaylorHyperNN Original (d=6),285,2494,2494,499,1995,12.0,7.0,6.0,
+additive_6,TaylorHyperNN Additive exp (d=6),285,2495,2495,500,1995,42.0,2.0,6.0,additive
+multiplicative_6,TaylorHyperNN Multiplicative exp (d=6),285,2496,2496,501,1995,34.0,3.0,6.0,multiplicative
+polynomial_10,TaylorHyperNN Original (d=10),285,2495,2495,500,1995,9.0,5.0,10.0,
+additive_10,TaylorHyperNN Additive exp (d=10),285,2495,2495,500,1995,33.0,2.0,10.0,additive
+multiplicative_10,TaylorHyperNN Multiplicative exp (d=10),285,2497,2497,502,1995,51.0,1.0,10.0,multiplicative
+polynomial_14,TaylorHyperNN Original (d=14),285,2493,2493,498,1995,15.0,3.0,14.0,
+additive_14,TaylorHyperNN Additive exp (d=14),285,2495,2495,500,1995,24.0,2.0,14.0,additive
+multiplicative_14,TaylorHyperNN Multiplicative exp (d=14),285,2496,2496,501,1995,44.0,1.0,14.0,multiplicative
+polynomial_18,TaylorHyperNN Original (d=18),285,2497,2497,502,1995,39.0,1.0,18.0,
+additive_18,TaylorHyperNN Additive exp (d=18),285,2495,2495,500,1995,15.0,2.0,18.0,additive
+multiplicative_18,TaylorHyperNN Multiplicative exp (d=18),285,2495,2495,500,1995,37.0,1.0,18.0,multiplicative

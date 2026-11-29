@@ -1,0 +1,18 @@
+{
+  "platform": "Windows Python with Ubuntu 24.04 WSL ngspice",
+  "compiler_version": "OpenVAF-Reloaded v24.0.2mob, OSDI 0.4",
+  "simulator_version": "ngspice 46",
+  "archives": {
+    "ngspice-46.tar.gz": {
+      "url": "https://codeload.github.com/danchitnis/ngspice-sf-mirror/tar.gz/refs/tags/ngspice-46",
+      "sha256": "8b8ffdbff3987d594ab141082dce6dd1e7bbdbdc9188650d08923af2aa39212a"
+    },
+    "openvaf.tar.gz": {
+      "url": "https://github.com/OpenVAF/OpenVAF-Reloaded/releases/download/v24.0.2mob/openvaf-r-v24.0.2mob-linux-x86_64.tar.gz",
+      "sha256": "b12b7b1726d103e18c2588c3a1f91f8475cf03df8a3bde14d919797d221e3110"
+    }
+  },
+  "verification_reference_commit": "8608d27eef5a4832af22d9eb64c7f97fc096c6e3",
+  "verification_reference_url": "https://gitlab.com/dmt-development/ihp_sg13g2_compact_models",
+  "initial_ngspice_42_failure": "ngspice 42 provided OSDI 0.3 and the freshly compiled dependencies targeted OSDI 0.4. Built and used ngspice 46."
+}

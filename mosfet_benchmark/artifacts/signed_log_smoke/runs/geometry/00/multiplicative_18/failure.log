@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\limue\Documents\Projects\TSFEG-NN\mosfet_benchmark\fit.py", line 190, in fit
+    nn.utils.clip_grad_norm_(model.parameters(), PROTOCOL["gradient_clip"], error_if_nonfinite=True)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\limue\AppData\Roaming\Python\Python313\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\limue\AppData\Roaming\Python\Python313\site-packages\torch\nn\utils\clip_grad.py", line 230, in clip_grad_norm_
+    total_norm = _get_total_norm(grads, norm_type, error_if_nonfinite, foreach)
+  File "C:\Users\limue\AppData\Roaming\Python\Python313\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\limue\AppData\Roaming\Python\Python313\site-packages\torch\nn\utils\clip_grad.py", line 110, in _get_total_norm
+    raise RuntimeError(
+    ...<4 lines>...
+    )
+RuntimeError: The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\limue\Documents\Projects\TSFEG-NN\mosfet_benchmark\analysis\signed_log_pilot.py", line 107, in run_job
+    details = training.fit(model, x[train], y[train], x[val], y[val], seed, folder, CPU, epochs, objective=objective)
+  File "C:\Users\limue\Documents\Projects\TSFEG-NN\mosfet_benchmark\fit.py", line 194, in fit
+    raise FloatingPointError(f"Epoch {epoch}, minibatch {index + 1}: {exc}") from exc
+FloatingPointError: Epoch 1, minibatch 23: The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`

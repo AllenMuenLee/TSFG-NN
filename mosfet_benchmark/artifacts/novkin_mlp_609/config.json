@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.1002/aisy.202500325",
+  "source_code": "https://github.com/TUM-AIPro/KAN-Transistors",
+  "seed": 0,
+  "split": "splits\\domain_00.npz",
+  "rows": {
+    "train": 34707,
+    "val": 7443,
+    "test": 7449
+  },
+  "features": [
+    "vgs_v",
+    "vds_v",
+    "vbs_v",
+    "w_m",
+    "l_m"
+  ],
+  "layers": [
+    5,
+    13,
+    16,
+    17,
+    1
+  ],
+  "activation": "Tanh",
+  "parameters": 609,
+  "dtype": "float64",
+  "device": "CPU",
+  "cpu_threads": 4,
+  "target": "natural logarithm of an ampere-valued current",
+  "output_bias_initial_value": -11.229402027667307,
+  "optimizer": "Adam",
+  "learning_rate": 0.005,
+  "weight_decay": 1e-05,
+  "batch_size": 34707,
+  "max_epochs": 2000,
+  "loss": "100*MSE(I) + MSE(ln I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+  "log_mask": "strictly positive currents in each partition, all currents used for linear MSE and evaluation",
+  "derivative_targets": "finite differences from consecutive same-sweep measurements within each partition",
+  "derivative_stencils": {
+    "train": {
+      "vgs": 11263,
+      "vds": 5171
+    },
+    "val": {
+      "vgs": 102,
+      "vds": 48
+    }
+  },
+  "log_points": {
+    "train": 33639,
+    "val": 7238
+  },
+  "scheduler": {
+    "type": "ReduceLROnPlateau",
+    "factor": 0.5,
+    "patience": 100,
+    "stop_below_lr": 1e-05
+  },
+  "checkpoint_selection": "lowest validation objective"
+}

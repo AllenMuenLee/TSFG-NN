@@ -1,0 +1,2 @@
+experiment,seed,model,model_name,protocol,device,status,failure,error,log
+domain,0,tanh,Classical NN (Tanh),full,cpu,failed,PermissionError,[WinError 5] Access is denied: 'C:\\Users\\limue\\Documents\\Projects\\TSFEG-NN\\mosfet_benchmark\\artifacts\\full\\runs\\domain\\00\\tanh\\history.tmp' -> 'C:\\Users\\limue\\Documents\\Projects\\TSFEG-NN\\mosfet_benchmark\\artifacts\\full\\runs\\domain\\00\\tanh\\history.csv',runs\domain\00\tanh\infrastructure_failure_01.log

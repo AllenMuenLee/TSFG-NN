@@ -1,0 +1,9 @@
+seed,model,model_name,rmse_ua,measured_rows
+0,multiplicative_2,TaylorHyperNN multiplicative exp d=2,41.50539860900195,14661
+0,additive_2,TaylorHyperNN additive exp d=2,66.99559276195299,14661
+0,kan,KAN,109.24744761128454,14661
+0,psp,PSP 103.6,195.54605940811663,14661
+1,multiplicative_2,TaylorHyperNN multiplicative exp d=2,32.80508561108115,14661
+1,additive_2,TaylorHyperNN additive exp d=2,86.45279846480409,14661
+1,kan,KAN,66.95840648891405,14661
+1,psp,PSP 103.6,195.54605940811663,14661

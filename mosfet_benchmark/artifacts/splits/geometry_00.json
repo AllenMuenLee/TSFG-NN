@@ -1,0 +1,29 @@
+{
+  "experiment": "geometry",
+  "seed": 0,
+  "geometry_domain": "convex hull of training (W, L) in micrometres",
+  "xmin": [
+    -0.5,
+    0.0,
+    -3.6,
+    1.5e-07,
+    3e-07
+  ],
+  "xspan": [
+    4.1,
+    3.6,
+    3.6,
+    9.85e-06,
+    9.7e-06
+  ],
+  "ymin": -5.2e-13,
+  "yspan": 0.008598200000520001,
+  "current_threshold_a": 2e-14,
+  "counts": {
+    "train": 34903,
+    "val": 7348,
+    "test": 7348,
+    "geometry_inside": 5511,
+    "geometry_outside": 1837
+  }
+}

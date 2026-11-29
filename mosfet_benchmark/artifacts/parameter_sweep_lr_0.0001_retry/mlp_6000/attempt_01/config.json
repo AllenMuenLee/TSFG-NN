@@ -1,0 +1,41 @@
+{
+  "model": "MLP",
+  "parameters": 6000,
+  "seed": 0,
+  "split": "splits/domain_00.npz",
+  "rows": {
+    "train": 34707,
+    "val": 7443,
+    "test": 7449
+  },
+  "features": [
+    "vgs_v",
+    "vds_v",
+    "vbs_v",
+    "w_m",
+    "l_m"
+  ],
+  "precision": "float64",
+  "device": "cuda:0",
+  "target_offset": -11.229402027667307,
+  "epochs": 1000,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "weight_decay": 1e-05,
+  "gradient_clip": 1.0,
+  "full_batch_size": 34707,
+  "gradient_chunk_size": null,
+  "scheduler": {
+    "factor": 0.5,
+    "patience": 100
+  },
+  "validation_checkpoint": "minimum composite loss",
+  "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+  "derivative_targets": "consecutive same-sweep measurements within each partition",
+  "threshold_a": 2e-14,
+  "hidden_widths": [
+    56,
+    51,
+    52
+  ]
+}

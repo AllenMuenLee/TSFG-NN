@@ -1,0 +1,44 @@
+[
+  {
+    "model": "ReLU original training",
+    "mape_pct": 3125697989.61287,
+    "rmspe_pct": 18728332362.557648,
+    "points": 7449,
+    "eligible": 7365
+  },
+  {
+    "model": "Taylor 18 multiplicative original training",
+    "mape_pct": 513342693.5318706,
+    "rmspe_pct": 3422853876.3874044,
+    "points": 7449,
+    "eligible": 7365
+  },
+  {
+    "model": "MLP log-current 657",
+    "mape_pct": 576.9215149831689,
+    "rmspe_pct": 8113.990062408923,
+    "points": 7449,
+    "eligible": 7365
+  },
+  {
+    "model": "MLP log-current 609",
+    "mape_pct": 1183.4166652705128,
+    "rmspe_pct": 16680.233977710162,
+    "points": 7449,
+    "eligible": 7365
+  },
+  {
+    "model": "Taylor 18 multiplicative log-current 609",
+    "mape_pct": 4972.614559310449,
+    "rmspe_pct": 98557.63175534109,
+    "points": 7449,
+    "eligible": 7365
+  },
+  {
+    "model": "Taylor 18 multiplicative log-current 2495",
+    "mape_pct": 771.7061947230991,
+    "rmspe_pct": 20373.790623848257,
+    "points": 7449,
+    "eligible": 7365
+  }
+]

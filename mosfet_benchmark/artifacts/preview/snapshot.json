@@ -1,0 +1,21 @@
+{
+  "successful_neural_runs": 128,
+  "successful_physics_evaluations": 200,
+  "planned_neural_runs": 1900,
+  "paired_seeds": {
+    "domain": [
+      0,
+      1
+    ],
+    "vgs": [
+      0,
+      1
+    ],
+    "vds": [
+      0
+    ],
+    "geometry": [
+      0
+    ]
+  }
+}

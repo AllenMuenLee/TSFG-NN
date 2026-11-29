@@ -1,0 +1,83 @@
+{
+  "experiment": "domain",
+  "seed": 0,
+  "model": "dnn_gan",
+  "model_name": "DNN + GAN",
+  "protocol": "smoke",
+  "device": "cpu",
+  "parameters": 2500,
+  "hyper_parameters": 0,
+  "predictor_parameters": 2500,
+  "fit_seconds": 0.5409135999943828,
+  "total_training_seconds": 1.5337975000002189,
+  "epochs": 1,
+  "best_epoch": 1,
+  "inference_batch_seconds": 0.00011759062499550055,
+  "inference_batch_size": 256,
+  "architecture": {
+    "hidden_dims": [
+      39,
+      33,
+      27
+    ],
+    "expected": 2500
+  },
+  "augmentation_rows": 17354,
+  "augmentation_seconds": 0.992883900005836,
+  "generator_parameters": 961,
+  "discriminator_parameters": 793,
+  "stop_reason": "epoch_limit",
+  "generalization_gap": 0.000989535656496482,
+  "held_out_geometry_gap": null,
+  "extrapolation_gap": null,
+  "geometry_extrapolation_gap": null,
+  "status": "ok",
+  "metrics": {
+    "train": {
+      "n": 34707,
+      "loss": 0.04578594298165857,
+      "mse_a2": 8.462277397250955e-07,
+      "rmse_a": 0.0009199063755214959,
+      "mae_a": 0.0008094077140387394,
+      "r2": 0.18707884522894103,
+      "mape_pct": 121422788898.58493,
+      "log_rmse_decades": 4.499100700070732,
+      "threshold_a": 2e-14,
+      "threshold_excluded": 387,
+      "threshold_excluded_fraction": 0.011150488374103262,
+      "sign_disagreements": 692
+    },
+    "val": {
+      "n": 7443,
+      "loss": 0.04664247114912871,
+      "mse_a2": 8.620583167093784e-07,
+      "rmse_a": 0.0009284709563090158,
+      "mae_a": 0.0008134495262798379,
+      "r2": 0.22551375243459637,
+      "mape_pct": 121450937681.97215,
+      "log_rmse_decades": 4.523603008054089,
+      "threshold_a": 2e-14,
+      "threshold_excluded": 65,
+      "threshold_excluded_fraction": 0.00873303775359402,
+      "sign_disagreements": 142
+    },
+    "test": {
+      "n": 7449,
+      "loss": 0.04677547863815505,
+      "mse_a2": 8.645165958115554e-07,
+      "rmse_a": 0.0009297938458666821,
+      "mae_a": 0.0008113297001055502,
+      "r2": 0.2716467178086416,
+      "mape_pct": 131667556125.55817,
+      "log_rmse_decades": 4.555610708272255,
+      "threshold_a": 2e-14,
+      "threshold_excluded": 84,
+      "threshold_excluded_fraction": 0.011276681433749491,
+      "sign_disagreements": 128
+    }
+  },
+  "distance": [],
+  "geometry": [],
+  "current_threshold_a": 2e-14,
+  "split_sha256": "d40c4ee2a82917b481c1f2745054134b11c3abf407fbd163750f39e3d7e0e60d"
+}

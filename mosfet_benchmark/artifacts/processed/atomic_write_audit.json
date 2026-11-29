@@ -1,0 +1,4 @@
+{
+  "held_windows_read_lock_seconds": 0.7,
+  "replace_succeeded_after_release": true
+}

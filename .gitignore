@@ -1,0 +1,4 @@
+__pycache__/
+.ruff_cache/
+/mosfet_benchmark/artifacts/large_parameter_sweep/
+/mosfet_benchmark/tools/openvaf-r-v24.0.2mob-linux-x86_64/bin/openvaf-r

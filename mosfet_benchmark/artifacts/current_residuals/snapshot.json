@@ -1,0 +1,31 @@
+{
+  "vds_seeds": [
+    0,
+    1
+  ],
+  "all_paired_seeds": {
+    "domain": [
+      0,
+      1
+    ],
+    "vgs": [
+      0,
+      1
+    ],
+    "vds": [
+      0,
+      1
+    ],
+    "geometry": [
+      0,
+      1
+    ]
+  },
+  "vds_kan_minus_multiplicative_degree2_rmse_ua": [
+    67.74204900228258,
+    34.153320877832904
+  ],
+  "vds_pair_wilcoxon_two_sided_p_unadjusted": 0.5,
+  "planned_neural_runs": 1900,
+  "successful_neural_runs": 177
+}

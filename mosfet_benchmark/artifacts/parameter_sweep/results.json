@@ -1,0 +1,398 @@
+[
+  {
+    "model": "MLP",
+    "parameters": 600,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": null,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "hidden_widths": [
+      19,
+      13,
+      15
+    ],
+    "status": "ok",
+    "epochs_run": 1000,
+    "best_epoch": 1000,
+    "seconds": 30.41010510000342,
+    "metrics": [
+      {
+        "partition": "train",
+        "mape_pct": 14278.978805113125,
+        "rmspe_pct": 443826.75499369425,
+        "points": 34707,
+        "eligible": 34320
+      },
+      {
+        "partition": "val",
+        "mape_pct": 12928.08812992929,
+        "rmspe_pct": 474090.02033955004,
+        "points": 7443,
+        "eligible": 7378
+      },
+      {
+        "partition": "test",
+        "mape_pct": 6299.8639726731135,
+        "rmspe_pct": 112913.20782479846,
+        "points": 7449,
+        "eligible": 7365
+      }
+    ]
+  },
+  {
+    "model": "Taylor",
+    "parameters": 600,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": null,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "predictor_width": 52,
+    "hypernetwork_widths": [
+      1,
+      1
+    ],
+    "predictor_parameters": 364,
+    "hypernetwork_parameters": 236,
+    "degree": 18,
+    "predictor_output_lr": 0.001,
+    "status": "ok",
+    "epochs_run": 1000,
+    "best_epoch": 1000,
+    "seconds": 35.0358494999964,
+    "metrics": [
+      {
+        "partition": "train",
+        "mape_pct": 3068.7667374808157,
+        "rmspe_pct": 82716.01743614936,
+        "points": 34707,
+        "eligible": 34320
+      },
+      {
+        "partition": "val",
+        "mape_pct": 2838.3865367766493,
+        "rmspe_pct": 55820.18364241354,
+        "points": 7443,
+        "eligible": 7378
+      },
+      {
+        "partition": "test",
+        "mape_pct": 3173.9259415750407,
+        "rmspe_pct": 75707.63093531871,
+        "points": 7449,
+        "eligible": 7365
+      }
+    ]
+  },
+  {
+    "model": "MLP",
+    "parameters": 6000,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": null,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "hidden_widths": [
+      56,
+      51,
+      52
+    ],
+    "status": "ok",
+    "epochs_run": 1000,
+    "best_epoch": 998,
+    "seconds": 32.08756519999588,
+    "metrics": [
+      {
+        "partition": "train",
+        "mape_pct": 2481.3180870140773,
+        "rmspe_pct": 44751.55286294513,
+        "points": 34707,
+        "eligible": 34320
+      },
+      {
+        "partition": "val",
+        "mape_pct": 2267.392217465591,
+        "rmspe_pct": 32275.365276702483,
+        "points": 7443,
+        "eligible": 7378
+      },
+      {
+        "partition": "test",
+        "mape_pct": 2049.384863839106,
+        "rmspe_pct": 26404.462758333157,
+        "points": 7449,
+        "eligible": 7365
+      }
+    ]
+  },
+  {
+    "model": "Taylor",
+    "parameters": 6000,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": null,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "predictor_width": 685,
+    "hypernetwork_widths": [
+      22,
+      7
+    ],
+    "predictor_parameters": 4795,
+    "hypernetwork_parameters": 1205,
+    "degree": 18,
+    "predictor_output_lr": 0.00041605839416058397,
+    "status": "ok",
+    "epochs_run": 1000,
+    "best_epoch": 997,
+    "seconds": 75.25519130000612,
+    "metrics": [
+      {
+        "partition": "train",
+        "mape_pct": 1282.066793536693,
+        "rmspe_pct": 26751.126143824145,
+        "points": 34707,
+        "eligible": 34320
+      },
+      {
+        "partition": "val",
+        "mape_pct": 1667.9832837283793,
+        "rmspe_pct": 34113.35542933791,
+        "points": 7443,
+        "eligible": 7378
+      },
+      {
+        "partition": "test",
+        "mape_pct": 1378.905634418617,
+        "rmspe_pct": 24803.79026467766,
+        "points": 7449,
+        "eligible": 7365
+      }
+    ]
+  },
+  {
+    "model": "MLP",
+    "parameters": 60000,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": null,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "hidden_widths": [
+      169,
+      173,
+      169
+    ],
+    "status": "ok",
+    "epochs_run": 1000,
+    "best_epoch": 951,
+    "seconds": 153.2216641999985,
+    "metrics": [
+      {
+        "partition": "train",
+        "mape_pct": 1745.734308482231,
+        "rmspe_pct": 42180.92986237975,
+        "points": 34707,
+        "eligible": 34320
+      },
+      {
+        "partition": "val",
+        "mape_pct": 1582.249402046092,
+        "rmspe_pct": 26826.63067922476,
+        "points": 7443,
+        "eligible": 7378
+      },
+      {
+        "partition": "test",
+        "mape_pct": 1246.5632248237723,
+        "rmspe_pct": 15223.092956469281,
+        "points": 7449,
+        "eligible": 7365
+      }
+    ]
+  },
+  {
+    "model": "Taylor",
+    "parameters": 60000,
+    "seed": 0,
+    "split": "splits/domain_00.npz",
+    "rows": {
+      "train": 34707,
+      "val": 7443,
+      "test": 7449
+    },
+    "features": [
+      "vgs_v",
+      "vds_v",
+      "vbs_v",
+      "w_m",
+      "l_m"
+    ],
+    "precision": "float64",
+    "device": "cuda:0",
+    "target_offset": -11.229402027667307,
+    "epochs": 1000,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "gradient_clip": 1.0,
+    "full_batch_size": 34707,
+    "gradient_chunk_size": 4096,
+    "scheduler": {
+      "factor": 0.5,
+      "patience": 100
+    },
+    "validation_checkpoint": "minimum composite loss",
+    "loss": "100*MSE(I) + MSE(log I) + MSE(gm) + MSE(gm') + MSE(gds) + MSE(gds')",
+    "derivative_targets": "consecutive same-sweep measurements within each partition",
+    "threshold_a": 2e-14,
+    "predictor_width": 6858,
+    "hypernetwork_widths": [
+      304,
+      24
+    ],
+    "predictor_parameters": 48006,
+    "hypernetwork_parameters": 11994,
+    "degree": 18,
+    "predictor_output_lr": 4.15573053368329e-05,
+    "status": "failed",
+    "epochs_run": 25,
+    "error": "RuntimeError: The total norm of order 2.0 for gradients from `parameters` is non-finite, so it cannot be clipped. To disable this error and scale the gradients by the non-finite norm anyway, set `error_if_nonfinite=False`"
+  }
+]

@@ -1,0 +1,44 @@
+IHP SG13G2 official PSP 103.6 NMOS-HV benchmark
+.lib "../../raw/ihp-sg13g2/libs.tech/ngspice/models/cornerMOShv.lib" mos_tt
+.temp 27
+.options tnom=27 gmin=1e-15 abstol=1e-16 reltol=1e-7
+VD0 d0 0 2.5
+VG0 g0 0 0.228
+VB0 b0 0 0
+X0 d0 g0 0 b0 sg13_hv_nmos w=2e-06 l=3.3e-07 ng=1 m=1 ad=6.8e-13 as=6.8e-13 pd=4.679999999999999e-06 ps=4.679999999999999e-06 rfmode=0 mm_ok=0 pre_layout=1
+VD1 d1 0 0.1
+VG1 g1 0 -0.15
+VB1 b1 0 -1.8
+X1 d1 g1 0 b1 sg13_hv_nmos w=2e-06 l=3.3e-07 ng=1 m=1 ad=6.8e-13 as=6.8e-13 pd=4.679999999999999e-06 ps=4.679999999999999e-06 rfmode=0 mm_ok=0 pre_layout=1
+VD2 d2 0 1.2
+VG2 g2 0 2.889
+VB2 b2 0 -3.6
+X2 d2 g2 0 b2 sg13_hv_nmos w=5e-06 l=3.3e-07 ng=1 m=1 ad=1.7e-12 as=1.7e-12 pd=1.068e-05 ps=1.068e-05 rfmode=0 mm_ok=0 pre_layout=1
+VD3 d3 0 0
+VG3 g3 0 0.162
+VB3 b3 0 0
+X3 d3 g3 0 b3 sg13_hv_nmos w=3e-07 l=3e-07 ng=1 m=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 rfmode=0 mm_ok=0 pre_layout=1
+VD4 d4 0 3.3
+VG4 g4 0 2.15
+VB4 b4 0 -1.8
+X4 d4 g4 0 b4 sg13_hv_nmos w=3e-07 l=3e-07 ng=1 m=1 ad=1.02e-13 as=1.02e-13 pd=1.28e-06 ps=1.28e-06 rfmode=0 mm_ok=0 pre_layout=1
+VD5 d5 0 3.6
+VG5 g5 0 3.6
+VB5 b5 0 0
+X5 d5 g5 0 b5 sg13_hv_nmos w=1e-05 l=3e-07 ng=1 m=1 ad=3.4e-12 as=3.4e-12 pd=2.068e-05 ps=2.068e-05 rfmode=0 mm_ok=0 pre_layout=1
+VD6 d6 0 0.1
+VG6 g6 0 1.75
+VB6 b6 0 -2.7
+X6 d6 g6 0 b6 sg13_hv_nmos w=1e-05 l=5e-06 ng=1 m=1 ad=3.4e-12 as=3.4e-12 pd=2.068e-05 ps=2.068e-05 rfmode=0 mm_ok=0 pre_layout=1
+.control
+pre_osdi ../../raw/ihp-sg13g2/libs.tech/ngspice/osdi/psp103.osdi
+pre_osdi ../../raw/ihp-sg13g2/libs.tech/ngspice/osdi/psp103_nqs.osdi
+pre_osdi ../../raw/ihp-sg13g2/libs.tech/ngspice/osdi/mosvar.osdi
+set numdgt=17
+set wr_singlescale
+op
+wrdata verification.dat vd0#branch vd1#branch vd2#branch vd3#branch vd4#branch vd5#branch vd6#branch
+set appendwrite
+quit
+.endc
+.end

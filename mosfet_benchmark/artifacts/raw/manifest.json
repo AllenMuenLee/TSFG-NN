@@ -1,0 +1,1093 @@
+{
+  "manifest_version": 2,
+  "repository": "IHP-GmbH/IHP-Open-PDK",
+  "commit": "e73adb4045731ddec21634146d536380057f6a26",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/README.md",
+      "sha": "c5eab8f3d1a304d30de92db81dc5500f89935812",
+      "size": 771,
+      "sha256": "20c526c6348f9bc73cdc283847e7df1c9c80547f0711c97285454f35a13a8635"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L0u33_S558_2~dc_idvd_vbmin~300K.mdm",
+      "sha": "294c28d3c31caaab4fe030a62603c3ea4708a59f",
+      "size": 23130,
+      "sha256": "2b6f62c0b12521da97b567254c1d17844634a54f33aa9557bfcea87d476eb118"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L0u33_S558_2~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "a4807844c0e1d6c0307a743ed7e8dfb48cb59b2e",
+      "size": 14342,
+      "sha256": "a1c4aba76849b72e42fb75ef0befefc4a36bda419f9f354bd1c9cbe4a4e7f263"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L0u33_S558_2~dc_idvd_vth~300K.mdm",
+      "sha": "0872b2062517ecd39d5dd4fb7b0fa9c382bafede",
+      "size": 14339,
+      "sha256": "cffa98c09f93daf0481098bb89fcfb7b24ab70aaf4e2b3f20fa65f472b660a78"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L0u33_S558_2~dc_idvd~300K.mdm",
+      "sha": "48b8a58706780db6524b1ccb40c56e3334abeabd",
+      "size": 23127,
+      "sha256": "81916b4a629c0dfed80d1f7c40808e42df0ffcdc53ee679d38afe29ada49f216"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L0u33_S558_2~dc_idvg~300K.mdm",
+      "sha": "9180df0698f9635985ea5411d23b4ee4f7de847e",
+      "size": 144293,
+      "sha256": "2fe825021d75e11313cea7ce5d72ab87fe40cc4c2d59a628f5f7315749aa80e3"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L10u0_S558_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "795efbff8446f52d02dfc74a8e13587ae716c195",
+      "size": 23128,
+      "sha256": "530b4ab93eb3c0b4cfebf4eeedaaa1041f02bd3ac7fd23806480efe5ceb58d5e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L10u0_S558_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "0cebd108dec8d3464c2f341084520348313e7f7d",
+      "size": 14340,
+      "sha256": "ab58e0b47c066f17e5905ed3d292d66279df71253b25f574a78f6bb5e5701762"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L10u0_S558_5~dc_idvd_vth~300K.mdm",
+      "sha": "4ad660fd9a5993e903d734deb3f6bcafb61460be",
+      "size": 14337,
+      "sha256": "f84e636911a58feda3a3bb75c6299bfc3135c62cea622d1739d13a1e87df85a8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L10u0_S558_5~dc_idvd~300K.mdm",
+      "sha": "0fb7c2d4e85911c336928229b2f0babe9e260e94",
+      "size": 23125,
+      "sha256": "1534e4746378b1dddd72df5833ec8d1f5f49a1022188466cfd88cc7163f74d0f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L10u0_S558_5~dc_idvg~300K.mdm",
+      "sha": "6a6007cd1c4bdf649a9dbc2b34f152bd5ac262c4",
+      "size": 144291,
+      "sha256": "f78ceae95f3d28aa8dc9ea9f040e275f678aa5a7acc0e9f8d270ea6caf845521"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L1u2_S558_3~dc_idvd_vbmin~300K.mdm",
+      "sha": "6e0ff17ba10b7acf4e0e11841e3f1e7a004411e2",
+      "size": 23128,
+      "sha256": "313c04423382ed192d5e1bcc833d6b50930d8fd8e2917aca4201e733080ecfc0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L1u2_S558_3~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "05c29995a04879d9efac6420b0d6a0aa502c445e",
+      "size": 14340,
+      "sha256": "8c64fe7bab15de159a110271aaea180aaf91df5f58916f6c4093639512bf63f6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L1u2_S558_3~dc_idvd_vth~300K.mdm",
+      "sha": "97f5d0c34b77c92936225071202072af28dac842",
+      "size": 14337,
+      "sha256": "a3bd030b92451b0be254fd43adb0897c584e224f10fec77d1ec7725d44a2bed1"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L1u2_S558_3~dc_idvd~300K.mdm",
+      "sha": "27295e4a3299a6c1dbc80e9ee118551c188c7dd5",
+      "size": 23125,
+      "sha256": "2ba8dae2f3149f5f070c53d5d992c3eba37df6165d40ad07a5f4b7478f9618a4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L1u2_S558_3~dc_idvg~300K.mdm",
+      "sha": "48e6778b022d91306e021fdc0a3a86ad32f4061f",
+      "size": 144291,
+      "sha256": "62ee10203aafd55ca2696be8cd564cb443e49d240c269bd8ff5b90e40ae2536e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L3u0_S558_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "0fa44bdae0907158a35482c88f4e7a3966235ed4",
+      "size": 23128,
+      "sha256": "b5c408c613c00694efc0f5a789946cb3cc863058f1ca8de0ef0bfbd54a21cdf7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L3u0_S558_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "fc40025ae1d5c4142d5051d00e019ea590dfddd0",
+      "size": 14340,
+      "sha256": "1191ca1b16cc97267c1f4ab93cae499b6549006b5b9f326503224d58fc8f85b6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L3u0_S558_4~dc_idvd_vth~300K.mdm",
+      "sha": "bf6ce2f81ce571d2076127928527f723e7d69ad0",
+      "size": 14331,
+      "sha256": "52124d9c67ab7fcccc740d07729d2f0d460fe757859cb752ddec8761477305fd"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L3u0_S558_4~dc_idvd~300K.mdm",
+      "sha": "544903d97705111877271ed5770d31fdfe76728c",
+      "size": 23125,
+      "sha256": "8a9fefea4dc149bcf51bcb074af29bb83bfcaf4304be4a654edcd03a5d85fa7a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W02u0_L3u0_S558_4~dc_idvg~300K.mdm",
+      "sha": "dc0fcde7307bb667db77f43b877d1671ddbdd03e",
+      "size": 144291,
+      "sha256": "c2723b2efec219c12fd5aeb61a01d688716d3557471636c8301ff3a700741360"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L0u33_S557_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "5937ceb63fec0a9baf98290ced8b763227a0861a",
+      "size": 23130,
+      "sha256": "22bd1007f1daa20669eec3c6b6b498a33bad93119a4809482d577d0a5ee750a5"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L0u33_S557_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "190096e54ffeb028434bcdd7bf3e23fbd5feae33",
+      "size": 14342,
+      "sha256": "82f740f8b15ef57f13f68da08a3ec071f60c3f5bc67a04ee6e887bc29b0088fe"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L0u33_S557_4~dc_idvd_vth~300K.mdm",
+      "sha": "277ec40c7ec29987a2e29fba37827dbd1103cc0e",
+      "size": 14339,
+      "sha256": "66887fccf20029357d78f438d35e4b5a0f6f8846dcf7b1fa8cf583e223cbf987"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L0u33_S557_4~dc_idvd~300K.mdm",
+      "sha": "6534bf6274854b3cd8a749fa2d8852aaedc7321d",
+      "size": 23127,
+      "sha256": "4eb87ed19ff027d753dd7324765301608c0e2ec5d7f2c089beff4756c64e2a5a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L0u33_S557_4~dc_idvg~300K.mdm",
+      "sha": "28d90898415a01aa0819ca75d650ccba2befb843",
+      "size": 144293,
+      "sha256": "8084d6a4327cf7a49560b00179f74f9cd91975c8aa8fae8dfe13ae4112085108"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L10u0_S558_1~dc_idvd_vbmin~300K.mdm",
+      "sha": "57d11ab410f10807b0d64f737ba26ab1103d9f1c",
+      "size": 23127,
+      "sha256": "0be6cd12a42cfa6ef389bf226a983548e6672136697a8a0e68d5a4babb98996b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L10u0_S558_1~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "689906c57193a75af5c21d18655ce3ad1b7229c5",
+      "size": 14336,
+      "sha256": "5bb472b937a07970719e095931a6af98352f13f1a6cf9979bf0ae76aa4be6ae5"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L10u0_S558_1~dc_idvd_vth~300K.mdm",
+      "sha": "dd3d9c6842a647f9ba9e649b4388f6fdbffe610e",
+      "size": 14336,
+      "sha256": "5e195e3ceaa8930f7cd24932009f9b9f52cc532b57156a3d71c7b69e28ebf9d8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L10u0_S558_1~dc_idvd~300K.mdm",
+      "sha": "4d44db990578922cb909ff7700ed32951db3b3de",
+      "size": 23124,
+      "sha256": "eec68dd189312f90746a14ff39e8446878dca4df74ca471e5e3c533bcb0d60f8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L10u0_S558_1~dc_idvg~300K.mdm",
+      "sha": "b4bca2aa3751548c1f0e1fc155a271bce7aac507",
+      "size": 144290,
+      "sha256": "0cb85ca4d51a0f16590a52869d6fe6b95dc603acf738a737e8ae8917013aa465"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L5u0_S557_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "5d4f706dd917205a52964a4eecce4b7419f0ac3f",
+      "size": 23129,
+      "sha256": "e089ee5025fe68e99b9c25e9971fd7e358f1b60e89d2c748fd05fcee561aca0d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L5u0_S557_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "ab37c9ecc466a437761d148ccf3db8817fbc8fca",
+      "size": 14341,
+      "sha256": "b65a76e9c8d8f4c60f384f7d901206fa59f257d5f1017b24cefb6b822b966e1c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L5u0_S557_5~dc_idvd_vth~300K.mdm",
+      "sha": "ab101ad4f3f199810a04afdb9820c9cea3e5e857",
+      "size": 14332,
+      "sha256": "d2f8620b4cc5db346a24b4ac1273de10aed3b94befe687b208f4e44448e51c2f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L5u0_S557_5~dc_idvd~300K.mdm",
+      "sha": "a8c115c4bc30b6d0dbc10aafd7921743fddccd65",
+      "size": 23126,
+      "sha256": "48d1792b4c38388073cf2f4a96b854f819246e9757290792367d71a4250f47fa"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W05u0_L5u0_S557_5~dc_idvg~300K.mdm",
+      "sha": "3f593455aa5e3b1f867a65b09b2db2498611ecde",
+      "size": 144292,
+      "sha256": "24a1c796dda466f310035090841f0e450282a4ba3d4ab942614c7cc9c9422911"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u15_L0u33_S547_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "adfb9ada6bdb73af9eea62971c76af0f7478c3a9",
+      "size": 23131,
+      "sha256": "eaccddc24159fdd94fa55fab72c6a0efa2d11863e5f256281866d80de343ad22"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u15_L0u33_S547_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "7ff228c39af60f7f061f1e05cd97840ab19f636f",
+      "size": 14343,
+      "sha256": "0eb33557735595e1f7e4591959ce730fa9f60b65ecc616f61dae1dee21b6b9c9"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u15_L0u33_S547_5~dc_idvd_vth~300K.mdm",
+      "sha": "e3b54c317678a89ae72bd215261c01ad9eda4ec4",
+      "size": 14340,
+      "sha256": "eada58d5b2e268802807b97ed9f2c9162cb1c6b387ce1cc6dbe9a65d2ac48c3d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u15_L0u33_S547_5~dc_idvd~300K.mdm",
+      "sha": "b02c9ce3b23026aba6ebeb62cf73b373e3953e48",
+      "size": 23128,
+      "sha256": "8eda2cb93d5cc1b07067acbd9b8324b90a7cc875e1ec9cd4b52ce83ab17b5928"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u15_L0u33_S547_5~dc_idvg~300K.mdm",
+      "sha": "e0227ad0f292b26fcfc514ea0fdaf7e6991d0767",
+      "size": 144294,
+      "sha256": "7fde9e167bb4317f3a5b9724050f2eabe2a7b67a44ea91b261af017021d5fb97"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u33_S560_2~dc_idvd_vbmin~300K.mdm",
+      "sha": "767bacafee76b7fc61a1358e2f70b66bd34f80f2",
+      "size": 23130,
+      "sha256": "6c367dd6fd49920ebe88e2a3df5cc4a04efbed43bac9f4a1a9011dbd343b8c9e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u33_S560_2~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "cda9c63c767f88212887046c640dc936b1624549",
+      "size": 14339,
+      "sha256": "b4395a951cbeb5a73bdd26376ba77a834d697267260a5e8d056f41bcde8feaf9"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u33_S560_2~dc_idvd_vth~300K.mdm",
+      "sha": "9797f3cb3012ef3cdaa807cef8ca3fc067f16c46",
+      "size": 14339,
+      "sha256": "4a534da7d7dd7219a125299f770b517586596417327285e79edf3722d513453a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u33_S560_2~dc_idvd~300K.mdm",
+      "sha": "afb36991a3e2e3880ddad87a48e2bd553400597d",
+      "size": 23127,
+      "sha256": "2c15fe678eb22f9a36f0aaf69a05c2fe7f09d7444aa3efb1eeb5a524d0be3633"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u33_S560_2~dc_idvg~300K.mdm",
+      "sha": "564feb1d14047a74a39014d7c89d02cc2d07cba1",
+      "size": 144293,
+      "sha256": "15da5ca3917767a74a42484e84060c365f406becd43c2671e7ce7360dfc45dd4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u35_S560_3~dc_idvd_vbmin~300K.mdm",
+      "sha": "7f0178a4d6fa355ba25a4a930441983904c09ab3",
+      "size": 23130,
+      "sha256": "c3d4d231b47b3a5dd0e129a7609ecfa6aed0e83065b946099c0fa171740ba1fd"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u35_S560_3~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "f8685f75575267f7a0bb3e396e99c9ef29af0a63",
+      "size": 14342,
+      "sha256": "c9ef05a9da8c20d4f07b4e18ef378bd5b059db2d3e4d17dd07fc83c405acf523"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u35_S560_3~dc_idvd_vth~300K.mdm",
+      "sha": "fa663cbf99398b97913674c66db9fc34a64a5caf",
+      "size": 14336,
+      "sha256": "58196dd5269878c6dd9e26d6dca2de2b9e623f8697f408523f592e6e26b910c6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u35_S560_3~dc_idvd~300K.mdm",
+      "sha": "859b89dc2b695cc8d160da50e5a4169da955561b",
+      "size": 23127,
+      "sha256": "504c91f0677f9a6ee4fdf76caf90cee2b7ecdd6ae61f7519941c71303a349e8c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u35_S560_3~dc_idvg~300K.mdm",
+      "sha": "cf59d07ea58bf9162b36a927ac24b3f57e8f7fe7",
+      "size": 144293,
+      "sha256": "ee052a84a034f10bdd749605003ec68e6e59dd3f5b5611089240c13cf8716403"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u3_S560_1~dc_idvd_vbmin~300K.mdm",
+      "sha": "69c6df03775ee0f63fac7fdfbdc170b3ea069198",
+      "size": 23130,
+      "sha256": "be18424c07064e0a30c07a60da4a170e681c0cd5391dceccc617b0f7e3d06fa3"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u3_S560_1~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "598366e5f6c0ced96e9422a8d55641bc8521ea6f",
+      "size": 14342,
+      "sha256": "d4ce9bf1fbbc853921679a99bdfd9d464b0a6d28b94967b69630fd8a08403bbf"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u3_S560_1~dc_idvd_vth~300K.mdm",
+      "sha": "22182d93949fac82f3b12415c547676438706387",
+      "size": 14339,
+      "sha256": "c8a819d773c4e02e43765e14408cb858589627dab020f90258bbb59c95970bbb"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u3_S560_1~dc_idvd~300K.mdm",
+      "sha": "561e59e90e6fa61526e60322866c4241e88e60e0",
+      "size": 23127,
+      "sha256": "e6218b3bcf5223d22e4154dab6da4112b2086c7fbf5d9f7d46887a990dfd28b0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u3_S560_1~dc_idvg~300K.mdm",
+      "sha": "4099267f98664cb4221645ac447e19dc51560207",
+      "size": 144293,
+      "sha256": "3184b16fafee6307c1031d2d85f6ce83084f57a53bdd761dbba8a56fc7bccf24"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u5_S560_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "f96b0b406c77fea1660952debda712176f72e86a",
+      "size": 23125,
+      "sha256": "406997c4b9e67c717a4d91c74788ed068ee0b2bd099afec3814f7b483ff88531"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u5_S560_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "b8789a2c9f86a7f249b11169351970e6506af7b3",
+      "size": 14337,
+      "sha256": "d824db8bdb091e1a71e238de0f2c14b6021a9b9eb9787f185617154ea3413669"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u5_S560_4~dc_idvd_vth~300K.mdm",
+      "sha": "61d756b069e9662d3cd496bbffe038bd3cb04669",
+      "size": 14334,
+      "sha256": "5cbefcb723f3e5fad051e48476cffb283f28397ce00df01a3012462e9b02a0d8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u5_S560_4~dc_idvd~300K.mdm",
+      "sha": "2cfef04df15e706bc8d89c524f5abecc9f4b246e",
+      "size": 23122,
+      "sha256": "2c6c2d18459b25a07b6d4614367ccb588d65b167536edf6220b498c1679897d0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L0u5_S560_4~dc_idvg~300K.mdm",
+      "sha": "72bcc59ae93f4a684049aaf59eb195e41df8072e",
+      "size": 144288,
+      "sha256": "fb032f69e82c8c3689984a06965e9076d1a519ef49fd7bbde4bbfb9ffe3aa42c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L10u0_S547_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "b6a3e036f24410f7ba237b50ae50d590bfb5e704",
+      "size": 23126,
+      "sha256": "fd84b7030e7c0c72484e40095f1d5637986976bcb5d5d9b4a78146ca6f6e65da"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L10u0_S547_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "43af46c1f810d65fcdfa5f1fa3f21c9042c3aeee",
+      "size": 14338,
+      "sha256": "4bd4d8ba392cc339dac6268fb9f3c3eae4a4d3d9a7da5919f7e90ce680512e5a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L10u0_S547_4~dc_idvd_vth~300K.mdm",
+      "sha": "c8d5f1992fc2dce30e6b59750a5902a86f366684",
+      "size": 14335,
+      "sha256": "148c3af5e92552bedda39b790f89125c941b8583a51f842f977cdf836a57aba2"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L10u0_S547_4~dc_idvd~300K.mdm",
+      "sha": "551fc30dafa53da8db266a32dcaf650b4041530a",
+      "size": 23123,
+      "sha256": "5d7f195129723aaf6f88917389aef9bf6b080e7da0d62757edaa4be2ad49ccec"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L10u0_S547_4~dc_idvg~300K.mdm",
+      "sha": "d52b178efda7f0ad340e094013b62ce7bb2b7aef",
+      "size": 144289,
+      "sha256": "052195cae9e93da2b34240833ba065315f4546dbea49d3ab2e5a8dd2cb1a45d7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L1u2_S560_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "7e2eabf66e3ecce3730925fdb3af99bd9f4b36fe",
+      "size": 23129,
+      "sha256": "e0b4e824bc42513fc3014f74989c7e24b5370ee39871cc35ffead5252c067a70"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L1u2_S560_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "30cf6e314ecc48fb146e1faf19c9d616a7ec6a04",
+      "size": 14338,
+      "sha256": "46e15127463555bc8a04d6c5ed4b1d0b294d7f12fa527318cdcf116b40a02139"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L1u2_S560_5~dc_idvd_vth~300K.mdm",
+      "sha": "586e8a24a90c5ca99bc331bd7d6f6bf2323cc151",
+      "size": 14338,
+      "sha256": "d8f8e1e9e356f393cc91565d8ca611942b8caac45800fd4b7073cca106358d92"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L1u2_S560_5~dc_idvd~300K.mdm",
+      "sha": "3a95d04bfce8245aa051abe2975015a0368ff0a8",
+      "size": 23126,
+      "sha256": "1ce169357624397c27398d975a938c53a7e1cbe6daf416b686ca0cd1d32ff615"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u3_L1u2_S560_5~dc_idvg~300K.mdm",
+      "sha": "6c7e46eef650b3a012721b2b0d1355eedc5810f3",
+      "size": 144292,
+      "sha256": "c58bf57d205670044dffbb26475a4bcc33f5a9a31380a658ec1ed3e7fc995456"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u33_S559_1~dc_idvd_vbmin~300K.mdm",
+      "sha": "307e8ed6d4d6560e7901e1b393e93b9c2183beb7",
+      "size": 23130,
+      "sha256": "5e4deb9d2bb7e2ef3c06c2377b9cc008fa7938118eafd73e1b0bf745997eb9b6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u33_S559_1~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "610d372e4d9604ccc1b861835cadec1b6290b354",
+      "size": 14342,
+      "sha256": "dae0cfa491960026f869a4ebbdec9fd85e107a70d31db8d869cbf22c0a3dece8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u33_S559_1~dc_idvd_vth~300K.mdm",
+      "sha": "417c58bd003c1207f182be34daf747493a871a53",
+      "size": 14339,
+      "sha256": "e8dceac6fcedaa7d1566a35a61c40ad140f98b42665b5773ae538b2cb583b774"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u33_S559_1~dc_idvd~300K.mdm",
+      "sha": "ef6a9b1c78a8a8cdddc928992077cddcabe1abce",
+      "size": 23127,
+      "sha256": "5788b747c871880569e9106553d18981fc2e22fbc89603f11429ff3755a5d1ff"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u33_S559_1~dc_idvg~300K.mdm",
+      "sha": "ff03b8798f568791c3b227889c414156f5651d68",
+      "size": 144293,
+      "sha256": "c6fecc1af2b8cb2a130493da9680d1712504fef2214bb4fb472128564cb1dc13"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u35_S559_2~dc_idvd_vbmin~300K.mdm",
+      "sha": "2b8ef998149bb94fe3b3564fda447d55cc47158e",
+      "size": 23130,
+      "sha256": "55b1c62df26e5221ac9b0c501f575f13bb1a25328e4a98a6e43e292e765f259e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u35_S559_2~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "be50f06c31f2d470ed8e5df7b71f665379ceed23",
+      "size": 14342,
+      "sha256": "23c7f72bdcbf6bc3c024710d8333000592bb5370163c897bbe938e1e63dfc483"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u35_S559_2~dc_idvd_vth~300K.mdm",
+      "sha": "1335c167a5ac1544973a00377c85df9b64611fbd",
+      "size": 14336,
+      "sha256": "9711e144882ea18a1d7a0067e6ddd111a3cf2249720a2dd65aa07c70678df3db"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u35_S559_2~dc_idvd~300K.mdm",
+      "sha": "1d3c30d833e65c14855604d25ae9cfd45139259b",
+      "size": 23127,
+      "sha256": "55f60baea0461848b433df2c195593d5d9c0d618512907757bf0c5323d90bde3"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u35_S559_2~dc_idvg~300K.mdm",
+      "sha": "ac0f5ee1dc49efb53a6611b8fc4ea846778d90fc",
+      "size": 144293,
+      "sha256": "4a5658330f8a76397a75ea5dd21c9ecd1b0c999762dc112d7174df0caac3d92f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u5_S559_3~dc_idvd_vbmin~300K.mdm",
+      "sha": "ba87546db2771610aae742dd0ff0e6d22e83ac1f",
+      "size": 23128,
+      "sha256": "55a59990cc1c0e28f215681ca2daab49b9dcb6f17a9149cbde924de5c6a0ecb1"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u5_S559_3~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "bdd0c7bfacdaeab5a548e5bbfd9fbf197fd89ac2",
+      "size": 14340,
+      "sha256": "68431edfe5c47545f590351d56e84158ddc97168f5000a1f186d409fd1583c9c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u5_S559_3~dc_idvd_vth~300K.mdm",
+      "sha": "b3a8bf0de96cfb34e11f3380abe13783b634a724",
+      "size": 14337,
+      "sha256": "02d0e6b249b285d6b98edeb00fbc391c45a712a07e56b2ea2f8ec57c2f9cde64"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u5_S559_3~dc_idvd~300K.mdm",
+      "sha": "8aaaaf0c340eed9a6c48a60e48b4318a976de4da",
+      "size": 23125,
+      "sha256": "5d9dfb73f42180ac056dd04c1c9973d1f5800f1e4f52b24eaa0aa052c4f4cc36"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L0u5_S559_3~dc_idvg~300K.mdm",
+      "sha": "0e5a614237c9e718e17201232404dc29bbdc943f",
+      "size": 144291,
+      "sha256": "cc6a5208591846658ea4756c6bc2f0aa85e99e3460721ee1047452a1f29eec81"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L10u0_S559_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "7d311ad55d9fed445ee6dc4b98f99e45924cd6cf",
+      "size": 23128,
+      "sha256": "c7cb725ce7de9ff229bcc8b12721342bb6ba79958232f3c8205b88f96f8cb4e8"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L10u0_S559_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "f8b79ab715bcfe4fa54efcfeb941e28cd96a6de1",
+      "size": 14340,
+      "sha256": "bfe1fb39e2ecbc52bfed297a9d62e4d8e7abeade036ce44423f2ad61cb1bdbce"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L10u0_S559_5~dc_idvd_vth~300K.mdm",
+      "sha": "42c29202deff8560d0e3e53c1a2a89d0df3c4267",
+      "size": 14337,
+      "sha256": "62ecdabb96a5da6df8f623b4100f6d419e25a99a0952ecacb897bd0b2dd9e2a7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L10u0_S559_5~dc_idvd~300K.mdm",
+      "sha": "4132113b733b2420299376d23ea5e41a9474c31d",
+      "size": 23125,
+      "sha256": "313278134b53f3bb76abfcfc6952c817e3706e09f9debe526c88968f245a3ee5"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L10u0_S559_5~dc_idvg~300K.mdm",
+      "sha": "abc5235a559fdbc6e81bfb32cf6f8b2023a3c74e",
+      "size": 144291,
+      "sha256": "94cf65197e34dedd1aa808182ae52825fa677443b7c3ef064e6b1693722caaf0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L1u2_S559_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "bccaadd28273c0359a88fe5152e7a08cd55a1714",
+      "size": 23128,
+      "sha256": "b0547ed72b39e8a18fffc8d187158e9a27f9807c804b4e5d57046e8d8c22ec22"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L1u2_S559_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "aa244321cef721b46e21287f5b29d613d3a2c2a5",
+      "size": 14340,
+      "sha256": "9d629bcbbe732d9d4e3bdece704c45308d657c26c9ae69a3b9415ba01b2fb943"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L1u2_S559_4~dc_idvd_vth~300K.mdm",
+      "sha": "e33bdce9d19061562518aea0bff87f97450b4a05",
+      "size": 14337,
+      "sha256": "dd00adf0b07d86e1adcd29b2ea5d74d901f7ea09b980976346f91a974c60581f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L1u2_S559_4~dc_idvd~300K.mdm",
+      "sha": "75a9f5f46a71009161b16cbb61aed01cb9cb51bd",
+      "size": 23125,
+      "sha256": "f996ad4d771dc6a317f08b8e40f008eb9a2190a9b845ae120d6a90ede579fa4e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W0u6_L1u2_S559_4~dc_idvg~300K.mdm",
+      "sha": "502099636eac105e9ca6b715458da0667a9931f3",
+      "size": 144291,
+      "sha256": "83c9d7bc050bd0be844ec7531d5ed1122404ba23f04021e4802a1f4da0025f1a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u33_S556_2~dc_idvd_vbmin~300K.mdm",
+      "sha": "ae0294823efb6d40c5874b6d809fbf962b06a5d6",
+      "size": 23130,
+      "sha256": "b9abd9bb655787f4aabcf525d1d108cf483c898dfbd1fe6bb14cb5a88d4e113b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u33_S556_2~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "82b09425337b141ccd3fda91660b3a654517a179",
+      "size": 14342,
+      "sha256": "f89ca20a3f5311b3c2024763a9589267ad3822e71b4b816a539c041d8dffa4d2"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u33_S556_2~dc_idvd_vth~300K.mdm",
+      "sha": "580b1af2240f594bc94238c7ed061395a2e81f01",
+      "size": 14339,
+      "sha256": "6940f6dc2fe98d1dd0e4686cab524f0d1f79eda3d0871e102a6f09acc0513bef"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u33_S556_2~dc_idvd~300K.mdm",
+      "sha": "5a2d04511d64784896940122955d2fb8ebe4368c",
+      "size": 23127,
+      "sha256": "3ba7b8ad3c4cc702db30b70c7e934027500522775b636023f3686ad3279accf6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u33_S556_2~dc_idvg~300K.mdm",
+      "sha": "b0d9b27c4dbfcf86f3d50b384b3ebf9203eb73b9",
+      "size": 144293,
+      "sha256": "239ae8f7542e0b787c63884a379784b3d62a962edc8c14e16b5453f352abe919"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u35_S556_3~dc_idvd_vbmin~300K.mdm",
+      "sha": "dee5008ddfedd27773dfbcd82d20ef17337a403b",
+      "size": 23130,
+      "sha256": "90207ea085ba5f287ede588c599c667f3002ea559a1443829071ae5700591fd7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u35_S556_3~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "d3233c6fa0d1054059a54a206999dde2ca988dde",
+      "size": 14342,
+      "sha256": "01e74f123e98f0a40d8f34234e530b8fc940caa5d6cd0543e8be966ade6e695d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u35_S556_3~dc_idvd_vth~300K.mdm",
+      "sha": "24778a481c7acd0a240e2274f401b1ef921e9f96",
+      "size": 14339,
+      "sha256": "d6ca3f5b3afcf3a4a9b408da1c80ed462dd99acabc9416e77c672aa5750c4eec"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u35_S556_3~dc_idvd~300K.mdm",
+      "sha": "eead82bc6164b3486f050032df7d03a230791beb",
+      "size": 23127,
+      "sha256": "9198b0076d16308fc52151ff696039f0560b798ca6e0f9b22f6d1e84b4439070"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u35_S556_3~dc_idvg~300K.mdm",
+      "sha": "e8fa2c156c61a6ec08c05ab4f01af9fcf4b86a5f",
+      "size": 144293,
+      "sha256": "ad7628b6b7bcf3d564beed303af34e561031cd515be72f49a4beb2b02b86c9f7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u3_S556_1~dc_idvd_vbmin~300K.mdm",
+      "sha": "3e9a6ef5c7a1b7aa95d67f53f6ec6d6c401ed0bb",
+      "size": 23130,
+      "sha256": "469cd13ec6971a3efbb78cf6ff0309d4bc3d6af7220e98ff81bd257d20f54010"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u3_S556_1~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "4cd4eafd3643f33860924812ffec917edab807ac",
+      "size": 14342,
+      "sha256": "6fa49a7491b90a55e3e51827ec384aca6898ba2b1462f852197f5cfd51afc61d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u3_S556_1~dc_idvd_vth~300K.mdm",
+      "sha": "bb5f858d1def5727f5dac0a13e2bd1f436b93015",
+      "size": 14339,
+      "sha256": "26e59fe6e5dab0899f045b5800327ecc75773005857e7a8083b72842f66531e4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u3_S556_1~dc_idvd~300K.mdm",
+      "sha": "70f0229e0930f8de9e14eeaed97046bec00a5586",
+      "size": 23127,
+      "sha256": "2e69f8bf8252f124211fab4322f191c0b57479674dcc200cd51af8ce6ee2b53d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u3_S556_1~dc_idvg~300K.mdm",
+      "sha": "8ecd0268929a5e710da741a115cfeefc8fd4b971",
+      "size": 144293,
+      "sha256": "3bd4203c528a99c79bead33996a99c119f5ae382882cb2197ab8ef0234e3d6df"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u5_S556_4~dc_idvd_vbmin~300K.mdm",
+      "sha": "d22e2f16cf4b1a79b9435fc0cc4320d05bdb779d",
+      "size": 23125,
+      "sha256": "870c3cf8e562672337463a544459818018c51d3507899d75a1c2d8f4426b696a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u5_S556_4~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "16ebbf5afe40b1e13065cf80f19163fae1842207",
+      "size": 14337,
+      "sha256": "d66b2f7390a47fee63c9ce3b607723f294127ff6ff31d024ea67241eff55adfb"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u5_S556_4~dc_idvd_vth~300K.mdm",
+      "sha": "7caf03c4dbea44452022adbce510a988b65400f4",
+      "size": 14334,
+      "sha256": "406fbe370187718c3913b4d562db80edd979a1600c23f9cc7e4e8864dc325769"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u5_S556_4~dc_idvd~300K.mdm",
+      "sha": "12fef64478e1100af0db0424f8efa06604028ac9",
+      "size": 23122,
+      "sha256": "5e6a374548b2d7e375c6ec6b24646d073545bb2a1c7bd2297679edb93670328d"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L0u5_S556_4~dc_idvg~300K.mdm",
+      "sha": "fae6d19f2a17d584403fb3c13a1b846f91050dd0",
+      "size": 144288,
+      "sha256": "f1a74da58d726e3cf4f4fcc7c9b33d55bb57175441031b8bbe7a4638f6086ff4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L10u0_S557_3~dc_idvd_vbmin~300K.mdm",
+      "sha": "5613b63e8ff50f3fe253927b71157ec948f8757d",
+      "size": 23125,
+      "sha256": "aa20af33034d7403ae58f942fadcc59b45eb4e292b090a209b7d7f53d5230cc5"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L10u0_S557_3~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "40a958607a9b1fffe403411a3a5ea4e32c9ad694",
+      "size": 14334,
+      "sha256": "30fd1643281dfcf5eaaa072467b4a4b431a2a6678baaba15a4c5cc1bf424b1fd"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L10u0_S557_3~dc_idvd_vth~300K.mdm",
+      "sha": "9ee8bb1a4dfc26252900446184729325a7ca6a2b",
+      "size": 14334,
+      "sha256": "7c8e468cbe0768ac645df7fa652a76c77da38eb8ee5336d394b116e9faa15bd9"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L10u0_S557_3~dc_idvd~300K.mdm",
+      "sha": "9d8636a66323b5e77af31b602777df3d808417f3",
+      "size": 23122,
+      "sha256": "acd0da93d225e70d30348b0255ff090957c3b144d7a2b2ff28c8348dfbd5610b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L10u0_S557_3~dc_idvg~300K.mdm",
+      "sha": "05154ae0a3c3c773a1babcf9239f475b233df34f",
+      "size": 144288,
+      "sha256": "918dc682944f92fe896006a47708841bfcd96af57a1e6e49377f78087d831202"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L1u2_S556_5~dc_idvd_vbmin~300K.mdm",
+      "sha": "4a4e19754bd94ed5086e4850a6d18131870ac705",
+      "size": 23128,
+      "sha256": "9d100117e4ce6c8bcf58467a35f904e21969c5292f0b2c67829a984e4157f9d4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L1u2_S556_5~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "eb19d1560bc54a261bc9eec7a995c377cd1640b2",
+      "size": 14337,
+      "sha256": "b79a3245d2cb0520efa1c0d76d753cc2bd6a9eb3d1376ba30d34fdb73f808d18"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L1u2_S556_5~dc_idvd_vth~300K.mdm",
+      "sha": "6d1f82014565a5fb3beec0b16fd00521b486b8da",
+      "size": 14334,
+      "sha256": "61e172f18f5d32503d707e59da264dd79281f023d706776b7f9ce0ec74ea2d2c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L1u2_S556_5~dc_idvd~300K.mdm",
+      "sha": "0c9717fcd9a8f8c1624b747fd11336c6f9533951",
+      "size": 23125,
+      "sha256": "1467a5b36e1137a9945bc2a6641b62144a296b1cce78e5d05bf345b011efb153"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L1u2_S556_5~dc_idvg~300K.mdm",
+      "sha": "1b47d519e895c42f9d8ae1aef0d91752b3c017bd",
+      "size": 144291,
+      "sha256": "744ca24570068e50b6e9e25da75f822ddc4df992a0145786df89e53abb96585a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L3u0_S557_1~dc_idvd_vbmin~300K.mdm",
+      "sha": "b74abd289b1e4cb5278499a48416267f90a31499",
+      "size": 23127,
+      "sha256": "7449759de769b5c3c30496b31586f859912d39af17cf7bae8e6236b32ba4425c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L3u0_S557_1~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "52a5430ab405fdcf16730004dba0bdd82f989203",
+      "size": 14339,
+      "sha256": "b28611a38a857a8db903975f826f0587d659422a8f5e5fe2445a8f4ebc60b52c"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L3u0_S557_1~dc_idvd_vth~300K.mdm",
+      "sha": "5c6bf577442dc43b44da459fccfe932d278e2256",
+      "size": 14336,
+      "sha256": "0d7bc6bb2ea3052e6460f6ae732d9cdd1cc59b91ca3eba09b25738ea859a25bb"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L3u0_S557_1~dc_idvd~300K.mdm",
+      "sha": "8924d20cc184f1dc33e7354823e4270684bfbfa0",
+      "size": 23124,
+      "sha256": "e7b16a75dd2745b2ee7dfa8b9ea1cb7b35887f8b1cc75e3e99474e82680d02b1"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L3u0_S557_1~dc_idvg~300K.mdm",
+      "sha": "5fc932c445564fa0461d30fd8947d1ee16125a41",
+      "size": 144290,
+      "sha256": "0ca2a56ac6163f8b635ed52ff732bd0de9cfdd51bf22f94c4787c5f2fa8bab43"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L5u0_S557_2~dc_idvd_vbmin~300K.mdm",
+      "sha": "6bdb713c50b6e048554fc6b60efdc76423b2be1d",
+      "size": 23127,
+      "sha256": "007badb21681e9f67da9c44879a0bca7fce3c3e9a2d5a28702874cb7293f6625"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L5u0_S557_2~dc_idvd_vth_vbmin~300K.mdm",
+      "sha": "72ac929df3ae6d9651bb0496db13ec416053b70c",
+      "size": 14339,
+      "sha256": "7776ed97613f988768112ab4770198342a5b5a493fa2a153335488a9f2e78177"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L5u0_S557_2~dc_idvd_vth~300K.mdm",
+      "sha": "6e1af184bcf6ce404682f2fe611efbaa4e58f166",
+      "size": 14336,
+      "sha256": "26f10a1bc94b1558cc1509b4ef10539b6b01c68c80f6d75185048d9eb47dab00"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L5u0_S557_2~dc_idvd~300K.mdm",
+      "sha": "5718d6b3b21cf315efb84448609155367f37f639",
+      "size": 23124,
+      "sha256": "440da142a51abe4b9e30311d400d8cdd1b22227844e7547d686dc7c578504a9b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.doc/meas/MOS/SG13_nmosHVXm1Y3/SG13_nmosHV~W10u0_L5u0_S557_2~dc_idvg~300K.mdm",
+      "sha": "44cd2abfe84fb47151553b63ba7c8e958e3edbd3",
+      "size": 144290,
+      "sha256": "164874117d5545ad2986817e9cc77d0644eae7c2451de03aa02d3ae4412401f1"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/cornerMOShv.lib",
+      "sha": "ff05ec5b87e9d04879ae9cc216c04a413522b7a5",
+      "size": 24384,
+      "sha256": "5a1f862dc304fdfe2fb9758b15d54809a688d83c3ce981dad2e8473b3e93481a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_moshv_mismatch.lib",
+      "sha": "6406f7d458fd2d67450201b2fc0cbce2550d4de5",
+      "size": 1167,
+      "sha256": "2e9612bdb8252c281f422511039dc9b3ea983892aec89f8ef3361592e68fed09"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_moshv_mod.lib",
+      "sha": "194238fbc89aefe3aaa9192251d3710ea6a0da0a",
+      "size": 9279,
+      "sha256": "58ce3084c253f2d3753c3b95386e8f4b81dcadfed4f4503dce56862a556c3328"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_moshv_mod_mismatch.lib",
+      "sha": "16f8d6e9ff4008b8ee6d75adb3dce6ccf9c25d41",
+      "size": 12375,
+      "sha256": "75c30f6975aad4cfe95af7c80fcea142ab0df6c9d7667c09120c7d0c9b814801"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_moshv_parm.lib",
+      "sha": "5a01f57235006f5fec98360eec794ce42f5b4916",
+      "size": 64329,
+      "sha256": "eea5bbed39184cb1e2654ae29425a9ed6ee2f2341d6cb76c472591c75237bd35"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_moshv_stat.lib",
+      "sha": "3975f39bd0ae20e3788b19102741651d2a006e57",
+      "size": 7399,
+      "sha256": "cd30f22637e41fdbbaba506ebe0f17746b8438027e4651a7a87b241a39d68903"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_svaricaphv_mod.lib",
+      "sha": "d0f1ec48ffb069c7f705d88de9f52357cd41258d",
+      "size": 5179,
+      "sha256": "b6ae39c7334c75c222ecdee9d6b04c9be48657e91351429aebac47d1192a9abb"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/ngspice/models/sg13g2_svaricaphv_mod_mismatch.lib",
+      "sha": "3574a02b953ed84f1666e3d7ce2e4acba52cad96",
+      "size": 5409,
+      "sha256": "064e1c751508149f2674914c1791c418195c55fff7d82236d20c2c79f49030fe"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/README.md",
+      "sha": "96391bab8af861ac36a9364087152a32cb1043e7",
+      "size": 852,
+      "sha256": "af6eb22034cb0e84a18279fd9eaf660f4ee730e5e844ace8417f90a81b138fab"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/adms-compile-va.sh",
+      "sha": "e6d3c7ab0f976548b7c6e20d3f2b12a09ef2c4c9",
+      "size": 613,
+      "sha256": "ebe323036d68786dd4f56024eae2a2c729b7727428afc4ed2e6f35abfe8fa602"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/cap_cmomf/cap_cmomf.va",
+      "sha": "349f5b95c00aac48564ca4435eda82bdf89e25ce",
+      "size": 7766,
+      "sha256": "f0f8c3c3c31a6b553c365f36ec04e6f1a5870d3ff06b6eba90ddefbc2f48cc6e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/cap_cmomi/cap_cmomi.va",
+      "sha": "f9bbc81b612fda7940b0318d77512ed07f14956a",
+      "size": 23637,
+      "sha256": "f8618465b9aa74d596983ded0e10780a9bccba3103b3a2daf58a44243ab5c210"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/mosvar/Changelog",
+      "sha": "64e4cbb6ab710a7205f9814557d5bf0a89350037",
+      "size": 283,
+      "sha256": "6fad40a4f10a5e41ac761973ab47afa316dd057e37d7f802986132c70547526f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/mosvar/discipline.h",
+      "sha": "b70ce89ad30a2e37e55f43b97ed924e413a94eff",
+      "size": 5340,
+      "sha256": "c57d71f2da4fe1dcd8212259cdfed8d5ec9846db93b9cc83ab3f5ca64cfda330"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/mosvar/macrosAndDefines_cmc.va",
+      "sha": "846c5fc37275953a10f5b2d0112711ee5a98911c",
+      "size": 10298,
+      "sha256": "dda168152714f25ec1c92f75166f22627ff568a3aebe73581c95cef3caaf655a"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/mosvar/mosvar.va",
+      "sha": "b1eb50e5a4e0785b55bb74d97f0a75dff2dd5695",
+      "size": 35538,
+      "sha256": "146eec0c2a9c3c437c53109f8ec42af68f75bd9d341e79797d2feda0340a19f6"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/mosvar/mosvarpspMacros.va",
+      "sha": "4c098469ad2194159f0478b69da9d4fb8092a14d",
+      "size": 14453,
+      "sha256": "c981ee834d00424c43fef2638b6e924d412f29115d2c8f40f8854efafe154cf5"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/openvaf-compile-va.sh",
+      "sha": "3712f467392bb0dc481121907c25b7001fb75c7b",
+      "size": 1538,
+      "sha256": "1894fdbc65393ecde6b9e192c885472076a059c02fd16b94dc5a6739371ac45e"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/Changelog",
+      "sha": "fc97d792701070796b9339b58890d4c9c82d0733",
+      "size": 806,
+      "sha256": "620be89aca4d27fd8e6f62bd43b7cbddfe4344dec88edf88217c76d3046bf2f7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/Common103_macrodefs.include",
+      "sha": "a88dbccddd1f901eee474ec54020bd1dcb1d0101",
+      "size": 11124,
+      "sha256": "14fb6781da0b440a7627aa605c3c59fbf9f755c8eca2b641765bb8d6248029e7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/JUNCAP200_InitModel.include",
+      "sha": "46d39877a3997aa0699931806f174f45c384777e",
+      "size": 16417,
+      "sha256": "335c2b2e8d1ffc9a9c7d820cbe82308e4a91894455f6bbae0e62cdfa9049c690"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/JUNCAP200_macrodefs.include",
+      "sha": "0723a00e1e804adc2f783c18be38e980fa6315b7",
+      "size": 29837,
+      "sha256": "00d5153fe0a5f1da6523e67354e05c1ae08db2196bf711534fe44b65fb907b65"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/JUNCAP200_parlist.include",
+      "sha": "bf0006d67c6d3aa35db7882d3e49431e81c34cff",
+      "size": 24507,
+      "sha256": "d4350de852c966098f74adbd24f70b3e2ed8fec87c7f7d3569ee18168ece5901"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/JUNCAP200_varlist.include",
+      "sha": "5733d9e03324362c203c84e212871234b216b46e",
+      "size": 5960,
+      "sha256": "ee30317a2f4a03bfb6bdca471d72feacfa02d5f7cce664fe6ede99482fed37e7"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/PSP103_macrodefs.include",
+      "sha": "da0e4d94ff78e407b772f84c0e069149a0cd7aba",
+      "size": 37047,
+      "sha256": "fcb3d0830353c28710645cd28c9caf7610ebc0a05ed1ef89e0ef3e0799581d2b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/PSP103_module.include",
+      "sha": "2d839ee791815f4c9e85774ef435c02a6466f3f1",
+      "size": 128004,
+      "sha256": "1a37803aea033a823a472d13c9a4fcd98fd8c0e069d8b95474e01a49647cc069"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/PSP103_nqs_macrodefs.include",
+      "sha": "03c369ab1e531339a3409cf1b49f832ae11fa27d",
+      "size": 27023,
+      "sha256": "d4e44d3c8634ce08502f9b25b4f6a56fbe75ce5b8a7d7be987af535b83f16746"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/PSP103_parlist.include",
+      "sha": "be936530b47feae1b31b2306d2bf65a928173e95",
+      "size": 101591,
+      "sha256": "7adbc8e7010fdc6b9c906dace441f2a443c4079693733387dad0d3e3a737ec6f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/PSP103_scaling.include",
+      "sha": "924080665756131e12fddd363a8a621b731146a7",
+      "size": 33128,
+      "sha256": "1a560ceffd722940f3aa67d64bcfc8f7925d4aa55a0c2caf0c933cf7a47dd54b"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/README.md",
+      "sha": "1fc48f774ddbdd17bcb95515f6254a2e20d83220",
+      "size": 198,
+      "sha256": "b5301fb60c1f92250c4f1a08c637e25b5ecf6c08ba9647aea3d773cb24c7cf39"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/juncap200.va",
+      "sha": "7d8a7a3412f79f49c614dfba04c4b141ed18b91a",
+      "size": 18506,
+      "sha256": "4833ba0c95cd9922d2277fe41ba7aa81028866b1850357273c4f62cd635d96e0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/psp103.va",
+      "sha": "f069f3621c0d98ce64b8b181daa14ef0d1087bbb",
+      "size": 2007,
+      "sha256": "9bab5086f8e203a820043538ede898d0812d07371b1aa6f081d806aaad95cd50"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/psp103_nqs.va",
+      "sha": "bf90def1ac48e08a783c355cab8570d656f78d73",
+      "size": 2019,
+      "sha256": "084ca6b4932a7db2717e7143345c9a9ff1bd62a1fb0db9af3100f7428aba91dd"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/psp103t.va",
+      "sha": "1a618e62c08a1e5de0461fe5dfa63351866bf98b",
+      "size": 1980,
+      "sha256": "856166de39aaa247204763e8e347c912fde8f27312f6a34e4cac975389810fd2"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/psp103/releasenotesPSP103.8.2.txt",
+      "sha": "99c90afce48ba18939d3721cc1667cd91fe64d88",
+      "size": 11098,
+      "sha256": "64cd7bc8090e4a2aaa495918f8f9ae44424205934edfd96dde96683135a872be"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/r3_cmc/Changelog",
+      "sha": "fc82c8736c3519d053f11dc454f1ac16970f4869",
+      "size": 164,
+      "sha256": "14e460005858ebdbdd21f83d9c7a3176e761825e86bfb82723a9bcd8d0e3bbf3"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/r3_cmc/LICENSE.txt",
+      "sha": "6e390f4b64caaf7ece51b0e6aca25048d5aac50a",
+      "size": 583,
+      "sha256": "60436a82eb1cff9e3e7fb4ba8c913b8adf72ff8578836d5134e376088a2bc698"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/r3_cmc/NOTICE.txt",
+      "sha": "2457e532cc47613badd5f3d5cb4a8069ba435567",
+      "size": 273,
+      "sha256": "fa3dc18885dd09baaffbf02fda561438df81787d1dd255f6218bcc2764f34132"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/r3_cmc/r3_cmc.va",
+      "sha": "60c8acb3b0041963fba6d452e85e3410a8a11184",
+      "size": 37892,
+      "sha256": "398746f45048a9e075913e85a982258b929c9042257339bf1fc47d7e25303551"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/r3_cmc/r3_cmc_macros.include",
+      "sha": "d8a4f7ac71cbf9521155e942d0d66cfb9a7084e7",
+      "size": 36457,
+      "sha256": "66e1bf0b43495a9c17454a1ac203171db5488edc7e19563f4f645389ba7eebb4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/vbic_1p3/LICENSE.txt",
+      "sha": "a4b4cbdf1a5cc3c90d0306867017600b0bc8e6c5",
+      "size": 11112,
+      "sha256": "f8303e68f99ec4056b4833dd3626ea661adf443bf0b8fbbebea0856898230db4"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/vbic_1p3/cmcGeneralMacrosAndDefines.va",
+      "sha": "0de1b04009ca9dc2341e5c8f9fed5ae76ccfc151",
+      "size": 14454,
+      "sha256": "b920ece34e29e4df75fa164dd65a551f47d007e26fd8da46892e20a40db26db0"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/vbic_1p3/cmcStandardModelMacros.va",
+      "sha": "614b7bfb76cded7e792e108b489dd558401a3058",
+      "size": 15473,
+      "sha256": "878a04c899234ea0075f1875048ba0c59292f8a5f1bb698f1ef2f637e5b6c72f"
+    },
+    {
+      "path": "ihp-sg13g2/libs.tech/verilog-a/vbic_1p3/vbic_1p3.va",
+      "sha": "c53f4e07b6719288d68e55b8edbb883e12d287a3",
+      "size": 52584,
+      "sha256": "93f2e9a73e74e89a30445fa43e11e34351c51c5e6898e0e8e3efb4bd25f96121"
+    }
+  ]
+}
