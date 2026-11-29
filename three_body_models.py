@@ -8,8 +8,8 @@ import torch
 from torch import Tensor, nn
 from torch.nn import functional as F
 
-from benchmark import count_parameters
 from classical_nn import ClassicalNN
+from models import count_parameters
 from taylor_hyper_nn import TaylorHyperNN
 
 STATE_SIZE = 12

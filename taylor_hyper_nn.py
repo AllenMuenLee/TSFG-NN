@@ -89,6 +89,61 @@ class TaylorHyperNN(nn.Module):
         with torch.no_grad():
             coefficient_head.bias.view(num_series, self.num_coefficients)[:, 1] = 1
 
+    @property
+    def order(self) -> int:
+        """The current polynomial order (degree)."""
+        return self.num_polynomial_coefficients - 1
+
+    def resize_coefficients(self, tensor: Tensor, order: int) -> Tensor:
+        """Resize a tensor laid out like the coefficient head's output rows.
+
+        Polynomial slots are added or removed after the current highest power,
+        before any correction slots. Added slots are zero.
+        """
+        num_series = self.input_dim + self.output_dim
+        grouped = tensor.unflatten(0, (num_series, self.num_coefficients))
+        polynomial, extra = grouped.split(
+            (
+                self.num_polynomial_coefficients,
+                self.num_coefficients - self.num_polynomial_coefficients,
+            ),
+            dim=1,
+        )
+        keep = min(order + 1, self.num_polynomial_coefficients)
+        padding = polynomial.new_zeros(
+            (num_series, order + 1 - keep, *polynomial.shape[2:])
+        )
+        return torch.cat((polynomial[:, :keep], padding, extra), dim=1).flatten(0, 1)
+
+    def set_order(self, order: int) -> dict[nn.Parameter, nn.Parameter]:
+        """Change the polynomial order by resizing only the coefficient head.
+
+        Hidden layers are unchanged. New coefficient weights and biases start at
+        zero, so increasing the order leaves the model's function unchanged.
+        Returns a mapping from replaced to new parameters for optimizer updates.
+        """
+        if order < 1:
+            raise ValueError("The polynomial degree must be at least 1.")
+        if order == self.order:
+            return {}
+        head = self.hyper_model[-1]
+        if not isinstance(head, nn.Linear):
+            raise TypeError("Changing the order requires a linear coefficient head.")
+        replaced = {}
+        with torch.no_grad():
+            for name in ("weight", "bias"):
+                old = getattr(head, name)
+                if old is None:
+                    continue
+                new = nn.Parameter(self.resize_coefficients(old.detach(), order))
+                setattr(head, name, new)
+                replaced[old] = new
+        extra = self.num_coefficients - self.num_polynomial_coefficients
+        self.num_polynomial_coefficients = order + 1
+        self.num_coefficients = order + 1 + extra
+        head.out_features = head.weight.shape[0]
+        return replaced
+
     def _transform(self, values: Tensor, coefficients: Tensor) -> Tensor:
         if self.correction is None:
             return _evaluate_polynomial(values, coefficients)
