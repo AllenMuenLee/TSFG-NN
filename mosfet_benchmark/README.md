@@ -56,10 +56,10 @@ remain terminal and retain their original seed and traceback.
 ## Results layout
 
 - [Processed data and conditions](artifacts/processed/metadata.json)
-- [Official PSP checks](artifacts/physical/verification.csv)
-- [Smoke-test report](artifacts/smoke/REPORT.md)
-- [Full-run status](artifacts/full/supervisor.json)
-- [Full benchmark report](artifacts/full/REPORT.md), generated from the available full-stage results
+
+The PSP verification command generates `artifacts/physical/verification.csv`.
+The report command writes `artifacts/smoke/REPORT.md` or
+`artifacts/full/REPORT.md` after the corresponding benchmark runs.
 
 Each stage saves configuration hashes, parameter counts and individual run
 folders. Each completed neural run has a best-validation checkpoint, measured
@@ -78,9 +78,10 @@ partition and measured-current range in current_error_percentages.csv.
 This pilot uses seed 0 in each of the four saved splits and tests the original,
 additive and multiplicative TaylorHyperNN variants at degrees 2, 10 and 18.
 It adds signed-log MSE and linear Huber terms with training-only scaling.
-The pilot uses its own checkpoints and compares its predictions with the saved
+The pilot uses its own checkpoints and compares its predictions with any saved
 linear-MSE runs on the same rows. The pilot cap is 200 epochs, compared with
-500 in the reference runs. [Pilot report](artifacts/signed_log_pilot/REPORT.md)
+500 in the reference runs. The report is written to
+`artifacts/signed_log_pilot/REPORT.md`.
 
 ## Large parameter sweep
 
@@ -92,6 +93,16 @@ On Windows, run the GPU preflight and then start the checkpointed sweep.
 The sweep fits Taylor degrees 6, 12, and 18, KAN, and the Tanh MLP at
 600,000 and 6 million trainable parameters. It adds the 60 million tier
 if every configuration's mean test RMSPE across seeds is at least 5%.
-The runner saves per-seed and aggregated results and records progress hourly
-under `artifacts/large_parameter_sweep`. Add `--hibernate` to request
-hibernation after the completed report is saved.
+The small and large parameter sweeps predict the natural log of current
+in amperes. The default MAPE objective exponentiates the prediction and
+divides each absolute current error by the magnitude of the measured
+current. Training, validation, and testing use the saved measurement floor.
+The large sweep saves per-seed results, summaries, and hourly progress in
+`artifacts/large_parameter_sweep_mape`. Use `--objective composite` for
+the earlier log-current and derivative-loss sweep. Add
+`--hibernate` to request hibernation after the completed report is saved.
+
+Run a single-seed comparison of the MLP and Taylor degree 18 at
+600 and 6,000 parameters.
+
+    python -m mosfet_benchmark.analysis.parameter_sweep --budgets 600 6000 --learning-rate 0.0001 --retry-nonfinite

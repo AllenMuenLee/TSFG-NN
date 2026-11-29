@@ -23,8 +23,8 @@ from torch import nn
 from torch.nn import functional as F
 
 from benchmark import count_parameters
-from mosfet_benchmark.analysis.novkin_mlp_pilot import SEED, SweepObjective
-from mosfet_benchmark.analysis.parameter_sweep import EPOCHS, run
+from mosfet_benchmark.analysis.novkin_mlp_pilot import SEED
+from mosfet_benchmark.analysis.parameter_sweep import EPOCHS, OBJECTIVES, PercentageObjective, build_objectives, run
 from mosfet_benchmark.data import FEATURES, TARGET, normalize, read_frame, replace_atomic, write_json
 from mosfet_benchmark.models import seed_all
 from taylor_hyper_nn import TaylorHyperNN
@@ -147,7 +147,7 @@ def chunk_size(kind, budget):
     return max(1, min(8192, activation_limit // width))
 
 
-def preflight(x):
+def preflight(x, measured, threshold, objective_name, offset):
     from kan import KAN
 
     device = x.device
@@ -174,7 +174,13 @@ def preflight(x):
             limit = chunk_size(kind, budget)
             features = x[:limit]
             start = perf_counter()
-            model(features).square().mean().backward()
+            output = model(features).flatten()
+            if objective_name == "mape":
+                objective = PercentageObjective(measured[:limit], threshold)
+                loss = objective.terms(output + offset).sum()
+            else:
+                loss = output.square().mean()
+            loss.backward()
             nn.utils.clip_grad_norm_(model.parameters(), 1., error_if_nonfinite=True)
             optimizer.step()
             if device.type == "cuda":
@@ -188,14 +194,14 @@ def preflight(x):
     return rows
 
 
-def seed_data(root, frame, features, current, seed):
+def seed_data(root, frame, features, current, seed, objective_name):
     split = root / "splits" / f"domain_{seed:02d}"
     info = json.loads(split.with_suffix(".json").read_text(encoding="utf-8"))
     with np.load(split.with_suffix(".npz")) as saved:
         parts = {part: saved[part] for part in ("train", "val", "test")}
     normalized = normalize(features, np.array(info["xmin"]), np.array(info["xspan"]))
     x = torch.from_numpy(normalized).to(current.device)
-    objectives = tuple(SweepObjective(frame, parts[part], current) for part in ("train", "val"))
+    objectives = build_objectives(objective_name, frame, parts, current, info["current_threshold_a"])
     return x, parts, objectives, info
 
 
@@ -225,9 +231,10 @@ def publish(out, stem, rows):
     write_json(out / f"{stem}.json", rows)
 
 
-def execute(out, root, frame, current, hibernate, seed_count):
+def execute(out, root, frame, current, hibernate, seed_count, objective_name):
     state = dict(status="running", pid=os.getpid(), started_utc=utc_timestamp(), monitor_interval_s=HOUR,
-                 device=str(current.device), seed_count=seed_count, hibernate_requested=hibernate, active=None)
+                 device=str(current.device), seed_count=seed_count, hibernate_requested=hibernate,
+                 objective=objective_name, active=None)
     write_json(out / "state.json", state)
     stop = threading.Event()
 
@@ -258,7 +265,7 @@ def execute(out, root, frame, current, hibernate, seed_count):
                                                and r["rmspe_mean_pct"] < TARGET_RMSPE for r in aggregated):
                 break
             for seed in range(seed_count):
-                x, parts, objectives, info = seed_data(root, frame, features, current, seed)
+                x, parts, objectives, info = seed_data(root, frame, features, current, seed, objective_name)
                 for kind in MODELS:
                     label = kind.lower().replace(" ", "_")
                     parent = out / f"{label}_{budget}"
@@ -274,7 +281,7 @@ def execute(out, root, frame, current, hibernate, seed_count):
                         write_json(out / "state.json", state)
                         result = run(case, kind, budget, x, current, ids, parts, objectives, info, lr,
                                      factory=partial(construct, seed=seed), gradient_batch=batch,
-                                     checkpoint_seconds=HOUR, seed=seed)
+                                     checkpoint_seconds=HOUR, seed=seed, objective_name=objective_name)
                         if result["seed"] != seed:
                             raise RuntimeError(f"Saved seed mismatch in {case}")
                         attempts.append(dict(result, directory=state["active"]))
@@ -305,7 +312,8 @@ def execute(out, root, frame, current, hibernate, seed_count):
         report = [
             "# Large MOSFET parameter sweep", "",
             f"{seed_count} matched random seeds, measured random test splits, {EPOCHS:,} full-batch epochs per run.",
-            "Checkpoint selection used validation loss. Budget escalation used mean held-out RMSPE across seeds.",
+            f"Training and checkpoint selection used the {objective_name} objective.",
+            "Budget escalation used mean held-out RMSPE across seeds.",
             f"The 60 million tier was {'run' if tested_largest else 'skipped because an earlier run reached the target'}.",
             "Percentage errors use the measurement floor of the saved training split.", "",
             "| Model | Trainable parameters | Seeds | Mean MAPE | SD of MAPE | Mean RMSPE | SD of RMSPE |",
@@ -346,11 +354,14 @@ def main():
     mode.add_argument("--run", action="store_true")
     parser.add_argument("--hibernate", action="store_true")
     parser.add_argument("--seeds", type=int, choices=range(1, 26), default=25)
+    parser.add_argument("--objective", choices=OBJECTIVES, default="mape",
+                        help="Training and checkpoint objective (default: MAPE on current in amperes)")
     args = parser.parse_args()
     if os.name != "nt":
         parser.error("This unattended runner is configured for the Windows benchmark host")
     root = Path(__file__).resolve().parents[1] / "artifacts"
-    out = root / "large_parameter_sweep"
+    objective_suffix = "_mape" if args.objective == "mape" else ""
+    out = root / f"large_parameter_sweep{objective_suffix}"
     out.mkdir(exist_ok=True)
     os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
     torch.set_num_threads(4)
@@ -359,8 +370,10 @@ def main():
     frame = read_frame(root)
     current = torch.from_numpy(frame[TARGET].to_numpy(copy=True)).to(device)
     if args.preflight:
-        x, parts, _, _ = seed_data(root, frame, frame[FEATURES].to_numpy(), current, SEED)
-        write_json(out / "preflight.json", preflight(x[parts["train"]]))
+        x, parts, objectives, info = seed_data(root, frame, frame[FEATURES].to_numpy(), current, SEED, args.objective)
+        train = parts["train"]
+        write_json(out / "preflight.json", preflight(x[train], current[train], info["current_threshold_a"],
+                                                    args.objective, objectives[0].log_current.median().item()))
         return
     with FileLock(out / ".run.lock", timeout=0):
         status_path = out / "state.json"
@@ -370,7 +383,7 @@ def main():
                     and previous.get("hibernate_command_utc")):
                 print("The requested sweep has already finished and requested hibernation.", flush=True)
                 return
-        execute(out, root, frame, current, args.hibernate, args.seeds)
+        execute(out, root, frame, current, args.hibernate, args.seeds, args.objective)
 
 
 if __name__ == "__main__":

@@ -69,7 +69,7 @@ try {
     $stderr = Join-Path $experiment "run-$stamp-$Seeds-seeds.stderr.log"
     $launch = @{
         FilePath = $pythonExe
-        ArgumentList = @('-m', $module, '--run', '--hibernate', '--seeds', "$Seeds")
+        ArgumentList = @('-m', $module, '--run', '--hibernate', '--seeds', "$Seeds", '--objective', 'composite')
         WorkingDirectory = $workspace
         RedirectStandardOutput = $stdout
         RedirectStandardError = $stderr

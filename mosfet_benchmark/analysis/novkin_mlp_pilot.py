@@ -216,6 +216,8 @@ def main():
             if comparison != run_name and path.is_file():
                 saved_runs[comparison] = path
     for baseline, path in saved_runs.items():
+        if not path.is_file():
+            continue
         with np.load(path) as data:
             if not np.array_equal(data["row_id"], row_ids):
                 raise ValueError(f"Unaligned saved predictions for {baseline}")
